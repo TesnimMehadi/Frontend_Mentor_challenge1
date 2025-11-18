@@ -1,0 +1,71 @@
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Funnel+Display:wght@300..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kelly+Slab&family=Nova+Flat&display=swap');
+    
+    body{
+      box-sizing: border-box;
+      width: 320px;
+      background-color: black;
+      margin: auto;
+      font-family: "Funnel Display", sans-serif;
+      font-optical-sizing: auto;
+      font-weight:300;
+      font-style: normal;
+      position: static;
+      margin-top: 10%;
+    }
+    
+    #div1 img{
+      width: 100px;
+      
+      border-radius: 100%;
+      position: relative;
+      margin-top: 30px;
+      margin-left: 30%;
+      
+    
+    }
+    #div1{
+      height:550px;
+      border: solid;
+      border-radius: 2%;
+      background-color: hsl(0, 0%, 8%);
+    }
+    p {
+      margin: 5px;
+    }
+    .p1, .p2, .p3{
+      text-align: center;
+      color: white;
+    }
+    .p1{
+      font-size: 20px;
+      font-family:Cormorant ;
+    }
+    .p2{
+      font-size: small;
+      color:  hsl(75, 94%, 57%);
+    }
+    #div2{
+      box-sizing: border-box;
+      text-align: center;
+      margin: auto;
+      width: 270px;
+      
+      padding-top: 10px;
+      display: grid;
+      grid-template-rows: max-content;
+      grid-template-columns:auto;
+      
+    }
+    .a1, .a2 ,.a3 ,.a4, .a5 {
+      box-sizing: border-box;
+      padding: 7px;
+      background-color: hsl(0, 0%, 20%);
+      color: white;
+    }
+    .a1:hover,.a2:hover, .a3:hover,.a4:hover,.a5:hover{
+      background-color:hsl(75, 94%, 57%);
+    }
+
+    
